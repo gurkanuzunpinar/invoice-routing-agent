@@ -14,7 +14,7 @@ It has been in production since 17 November 2026. It runs on a single office PC 
 
 A fuel retail group runs its stations under a single tax ID. In Turkish e-invoicing, each branch can have its own receiving mailbox (an *alias*), and **the sender picks which one to deliver to**. Senders often pick the wrong one: a default, whatever they used last time, or the head office.
 
-An invoice in the wrong mailbox gets booked to the wrong branch. Nothing fails, so nobody notices until someone checks each branch's purchases by hand. That check used to happen every month while preparing the VAT return. In the three-year archive, between 2% and 23% of invoices with clear evidence of their branch had landed in the wrong mailbox, depending on the period.
+An invoice in the wrong mailbox gets booked to the wrong branch. Nothing fails, so nobody notices until someone checks each branch's purchases by hand. That check used to happen every month while preparing the VAT return. It caught most of them, but not all: in the three-year archive, even after the monthly check, between 2% and 23% of invoices with clear evidence of their branch were still in the wrong mailbox, depending on the period. Before the check, the share was far higher.
 
 ## No integration, so it works like a clerk
 

@@ -14,7 +14,7 @@ Tedarikçiler e-faturaları sık sık yanlış şubenin posta kutusuna gönderiy
 
 Bir akaryakıt perakende grubu istasyonlarını tek bir vergi numarasıyla işletiyor. e-Faturada her şubenin ayrı bir posta kutusu etiketi (PK) olabiliyor ve **faturanın hangi etikete gideceğini gönderen seçiyor**. Gönderenler de sık sık yanlış etiketi seçiyor: varsayılanı, en son kullandığını ya da merkezi.
 
-Yanlış kutuya düşen fatura yanlış şubeye kaydediliyor. Ortada bir hata mesajı olmadığı için kimse fark etmiyor. Bu ancak biri şubelerin alışlarını tek tek kontrol ettiğinde ortaya çıkıyor; bu kontrol de her ay KDV beyannamesi hazırlanırken elle yapılıyordu. Üç yıllık arşivde, şubesi açıkça belli olan faturaların dönemine göre %2 ile %23'ü yanlış kutudaydı.
+Yanlış kutuya düşen fatura yanlış şubeye kaydediliyor. Ortada bir hata mesajı olmadığı için kimse fark etmiyor. Bu ancak biri şubelerin alışlarını tek tek kontrol ettiğinde ortaya çıkıyor; bu kontrol de her ay KDV beyannamesi hazırlanırken elle yapılıyordu. Bu kontrol yanlışların çoğunu yakalıyordu ama hepsini değil: üç yıllık arşivde, şubesi açıkça belli olan faturaların aylık kontrolden sonra bile dönemine göre %2 ile %23'ü hâlâ yanlış kutudaydı. Kontrolden önce bu oran çok daha yüksekti.
 
 ## Entegrasyon yok; sistem bir muhasebe çalışanı gibi çalışıyor
 
